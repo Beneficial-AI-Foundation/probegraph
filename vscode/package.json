@@ -224,10 +224,12 @@
     "minimatch@^9": "^11.0.10",
     "minimatch@^10": "^11.0.10",
     "@vscode/test-cli": {
-      "glob": "^14.0.6"
+      "glob": "^14.0.6",
+      "minimatch": "^11.0.10"
     },
     "test-exclude": {
-      "glob": "^14.0.6"
+      "glob": "^14.0.6",
+      "minimatch": "^11.0.10"
     }
   }
 }
